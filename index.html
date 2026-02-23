@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rawan Mohsen | Front-End Developer</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Rawan Mohsen Front-End Developer Portfolio">
+  <meta name="keywords" content="Front-End Developer, HTML, CSS, JavaScript, Bootstrap, Portfolio">
+  <meta name="author" content="Rawan Mohsen">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<body>
+
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+  <div id="progress-bar"></div>
+
+  <div id="tsparticles"></div>
+
+  <nav>
+    <div class="logo">Rawan</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero container" id="home">
+    <div>
+      <h1>Hello, I'm <span style="color: #818cf8f5;">Rawan Mohsen</span> </h1>
+      <h3>Front-End Developer</h3>
+      <p style="margin: 5px 0;">Turning designs <span style="color: #818cf8f5;">into</span> Responsive web site</p>
+      <a href="cv.pdf" class="btn" download>Download CV</a>
+    </div>
+    <img src="img/IMG-20251114-WA0102(1)(1).png" alt="profile">
+  </section>
+
+
+
+
+  <section id="about" class="container reveal">
+    <h2>About Me</h2>
+    <p style="font-size: 20px; text-align: center;">I'm Front-End Developer who creates modern, Responsive websites for
+      small businesses and startups. I focus on turning ideas and designs info fast, user-friendly Websites using HTML,
+      CSS, JavaScript & Bootstrap, with strong attention to details and user experience.
+      My goal is to deliver professional, clean, and scalable websites that help clients present their projects
+      effectively and grow their online presence.</p>
+  </section>
+
+
+
+
+  <section id="skills" class="container reveal">
+    <div class="skills-category">
+      <h2>Skills</h2>
+      <div>
+        <p>HTML</p>
+        <div class="bar">
+          <div class="progress html"></div>
+        </div>
+        <p>CSS</p>
+        <div class="bar">
+          <div class="progress css"></div>
+        </div>
+        <p>JavaScript</p>
+        <div class="bar">
+          <div class="progress js"></div>
+        </div>
+        <p>Bootstarp</p>
+        <div class="bar">
+          <div class="progress bootstrap"></div>
+        </div>
+        <p>Tailwind</p>
+        <div class="bar">
+          <div class="progress tailwind"></div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="tools-category">
+      <h3 class="tools-category-title"><i class="fas fa-tools"></i> Tools</h3>
+      <div class="tools">
+        <div class="tool-card">
+          <i class="fab fa-git-alt"></i>
+          <span>Git</span>
+        </div>
+        <div class="tool-card">
+          <i class="fab fa-github"></i>
+          <span>GitHub</span>
+        </div>
+        <div class="tool-card">
+          <i class="fas fa-laptop-code"></i>
+          <span>VS Code</span>
+        </div>
+        <div class="tool-card">
+          <i class="fas fa-globe"></i>
+          <span>Netlify</span>
+        </div>
+        <div class="tool-card">
+          <i class="fas fa-search"></i>
+          <span>DevTools</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Education -->
+  <section id="education" class="container reveal">
+    <h2>Education</h2>
+
+    <div class="timeline">
+
+      <!-- <div class="timeline-item">
+        <h3>Bachelor of Commerce</h3>
+        <span>Faculty of Commerce</span>
+        <p>Graduation Year: 2026</p>
+      </div> -->
+
+      <div class="timeline-item">
+        <h3>Web Design Scholarship</h3>
+        <span>NTI – National Telecommunication Institute</span>
+        <p>Studied HTML, CSS, JavaScript & Bootstrap</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Front-End Workshop</h3>
+        <span>University Training Program</span>
+        <p>Practical training on building responsive websites</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>ICDL Certification</h3>
+        <span>International Computer Driving License</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Projects -->
+  <section id="projects" class="container reveal">
+    <h2>Projects</h2>
+
+    <div class="grid">
+
+      <!-- Project 1 -->
+      <div class="card">
+        <img src="img/doccure.png" alt="Doccure Web">
+        <h3>Doccure Web</h3>
+        <p>Responsive medical booking website built using HTML, CSS & JavaScript.</p>
+
+        <div class="project-buttons">
+          <a href="https://github.com/rawanmohsen311-star/Doccure-web" target="_blank" class="btn">GitHub</a>
+          <a href="#" target="_blank" class="btn demo-btn">Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="card">
+        <img src="img/web-green.png" alt="Web Green">
+        <h3>Web Green</h3>
+        <p>Modern responsive eco-themed website using Bootstrap.</p>
+
+        <div class="project-buttons">
+          <a href="https://github.com/rawanmohsen311-star/web-green" target="_blank" class="btn">GitHub</a>
+          <a href="#" target="_blank" class="btn demo-btn">Live Demo</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="container reveal">
+    <h2>Testimonials</h2>
+    <div class="testimonial active">
+      <p>"Professional and detail-oriented developer."</p>
+    </div>
+    <div class="testimonial">
+      <p>"Delivered high-quality work on time."</p>
+    </div>
+  </section>
+
+  <section id="contact" class="container reveal">
+    <h2>Contact Us</h2>
+
+
+    <div class="container contact-container">
+
+      <div class="contact-info">
+        <h3 class="contact-title">Let's work together!</h3>
+        <p class="contact-text">
+          I'm currently available for freelance work or full-time positions.
+          Feel free to reach out if you have a project in mind!
+        </p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>rawanmohsenbayuomi@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Cairo, Egypt</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+20 1117048420</span>
+          </div>
+        </div>
+
+        <div class="contact-social">
+          <a href="https://github.com/Rawanmohsenbayuomi-31" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/rawan-mohsen-772482307?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="rawanmohsenbayuomi@gmail.com" class="social-link" target="_blank"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <!-- Form using Formspree (No backend needed) -->
+      <!-- <form action="https://formspree.io/f/mvzbwnzj" method="POST" class="contact-form">
+
+          <input type="text" name="name" placeholder="Your Name" required>
+
+          <input type="email" name="email" placeholder="Your Email" required>
+
+          <textarea name="message" placeholder="Your Message" required></textarea>
+
+          <button type="submit" class="btn" id="sendBtn">Send Message</button>
+
+        </form> -->
+
+
+      <form id="contact-form">
+
+       
+          <input type="text" id="contact-name" class="form-control" placeholder="Your Name" required>
+
+          <input type="email" id="contact-email" class="form-control" placeholder="Your Email" required>
+
+          <textarea id="contact-message" class="form-control" rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn btn-primary" id="sendBtn">
+          <span class="submit-text">Send Message</span>
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© <span id="year">2026</span> Rawan Mohsen.</p>
+    </div>
+  </footer>
+
+  <script>
+    /* Cursor */
+    // document.addEventListener("mousemove", (e) => {
+    //   document.querySelector(".cursor").style.left = e.clientX + "px";
+    //   document.querySelector(".cursor").style.top = e.clientY + "px";
+    // });
+  </script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
